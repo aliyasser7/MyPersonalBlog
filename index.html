@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Personal Blog</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1 class="blog-title">My Personal Blog</h1>
+  </header>
+  <section class="controls">
+    <input type="text" id="searchInput" placeholder="Search posts by title...">
+    <div class="categories">
+      <button data-category="All" class="filter-btn active">All</button>
+      <button data-category="Tech" class="filter-btn">Tech</button>
+      <button data-category="Travel" class="filter-btn">Travel</button>
+      <button data-category="Food" class="filter-btn">Food</button>
+    </div>
+  </section>
+  <main>
+    <div id="postsContainer" class="posts-grid"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
